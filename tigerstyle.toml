@@ -1,0 +1,5 @@
+extend_select = ["TS022", "TS026"]
+
+[extend-per-file-ignores]
+"src/main.zig" = ["TS005"]
+"src/system/win32.zig" = ["TS003"]
